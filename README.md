@@ -18,7 +18,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
-
+models.py:
 ```
 
 from django.db import models
@@ -39,6 +39,13 @@ class FoodItem(models.Model):
         return self.food_name
 
 ```
+admin.py:
+~~~
+from django.contrib import admin
+from .models import FoodItem
+
+admin.site.register(FoodItem)
+~~~
 
 ## OUTPUT
 
